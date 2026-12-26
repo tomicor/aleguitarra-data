@@ -83,19 +83,19 @@
 <p class="meta">Aplicación: <strong>Ale Guitarra</strong> · Desarrollador: <strong>CorApps</strong> · Última actualización: 26 de diciembre de 2026</p>
 
 <div class="highlight">
-  <p><strong>Resumen:</strong> Ale Guitarra es una aplicación gratuita. No solicitamos cuentas ni datos personales. La mayoría de la información se guarda solo en tu dispositivo. Cuando creás o importás listas compartidas, esos datos (sin información personal identificable) se sincronizan con un servicio público de almacenamiento (GitHub) para que funcionen entre dispositivos.</p>
+  <p><strong>Resumen:</strong> Ale Guitarra es una aplicación gratuita. No solicitamos cuentas ni datos personales. La mayoría de la información se guarda solo en tu dispositivo. Cuando usás listas compartidas o «Mi iglesia», o nos pedís una canción, esos datos se guardan en un servicio externo para que funcionen entre dispositivos o para que nos lleguen. También podemos enviarte avisos y, ocasionalmente, una breve encuesta anónima que podés no responder. El micrófono se usa solo para el afinador y no graba nada. En ningún caso sabemos quién sos.</p>
 </div>
 
 <h2>1. Sobre la aplicación y el desarrollador</h2>
-<p>Ale Guitarra es una aplicación móvil desarrollada por <strong>CorApps</strong> (Tomás Corvetto, Uruguay) cuyo propósito es brindar acceso gratuito a letras y acordes de canciones cristianas para guitarra. La aplicación es 100% gratuita y sin compras dentro de la app.</p>
+<p>Ale Guitarra es una aplicación móvil desarrollada por <strong>CorApps</strong> (Tomás Corvetto, Uruguay) cuyo propósito es brindar acceso gratuito a letras y acordes de canciones cristianas para guitarra. La aplicación es 100% gratuita y sin compras dentro de la app. Está disponible para dispositivos <strong>Android</strong> (a través de Google Play) e <strong>iOS</strong> (a través de la App Store de Apple).</p>
 <p>El desarrollador puede ser contactado en: <a href="mailto:tomicorvetto@gmail.com">tomicorvetto@gmail.com</a></p>
 
 <h2>2. Autorización de uso del nombre y del contenido</h2>
 <p>El nombre "Ale Guitarra" y el contenido musical (letras y acordes de canciones cristianas) provienen del sitio web <strong>aleguitarra.com</strong>, propiedad de <strong>Alejandro López</strong>. La aplicación se publica con su autorización expresa y por escrito para uso no comercial y educativo.</p>
-<p>La aplicación no genera ingresos por la distribución de este contenido. Las donaciones voluntarias mediante PayPal se utilizan exclusivamente para cubrir costos de mantenimiento (dominio, hosting, certificaciones de Google Play).</p>
+<p>La aplicación no genera ingresos por la distribución de este contenido.</p>
 
 <h2>3. Datos que se procesan</h2>
-<p>A continuación detallamos exactamente qué datos se procesan, cómo y para qué. Esta información es coherente con el formulario de Seguridad de Datos (Data Safety) de Google Play.</p>
+<p>A continuación detallamos exactamente qué datos se procesan, cómo y para qué. Esta información es coherente con el formulario de <strong>Seguridad de Datos (Data Safety)</strong> de Google Play y con la sección <strong>App Privacy</strong> de la App Store de Apple.</p>
 
 <h3>3.1 Datos guardados solo en tu dispositivo (no se transmiten)</h3>
 <table>
@@ -104,45 +104,87 @@
   <tr><td>Últimas 10 canciones abiertas</td><td>Mostrarte el historial reciente</td></tr>
   <tr><td>Tono guardado por canción y modo de cifrado (Latino/Americano)</td><td>Recordar tus preferencias</td></tr>
   <tr><td>Listas personales locales</td><td>Que las puedas usar offline</td></tr>
+  <tr><td>Notas privadas y letras adaptadas para uso personal</td><td>Que las veas solo vos</td></tr>
+  <tr><td>Preferencia de tema (claro/oscuro) e idioma del contenido (español, guaraní o portugués)</td><td>Recordar cómo preferís usar la app</td></tr>
 </table>
 <p>Estos datos nunca salen de tu dispositivo. Si desinstalás la aplicación, se eliminan automáticamente.</p>
 
-<h3>3.2 Datos que se transmiten al usar listas compartidas</h3>
-<p>Cuando creás o importás una lista compartida, los siguientes datos se transmiten a un repositorio público alojado en <strong>GitHub</strong>:</p>
+<h3>3.2 Datos que se transmiten al usar listas compartidas y «Mi iglesia»</h3>
+<p>Cuando creás o importás una lista compartida, o usás «Mi iglesia», los siguientes datos se guardan en <strong>Supabase</strong>, un servicio de base de datos:</p>
 <table>
-  <tr><th>Dato</th><th>Tipo (Data Safety)</th><th>Para qué</th></tr>
-  <tr><td>Nombre de la lista (elegido por vos)</td><td>Other user-generated content</td><td>Identificar la lista</td></tr>
-  <tr><td>Lista de canciones (referencias internas, sin contenido personal)</td><td>Other user-generated content</td><td>Sincronizar la lista entre dispositivos</td></tr>
-  <tr><td>Identificador anónimo del dispositivo</td><td>Device or other IDs</td><td>Saber quién es el creador (sin identificar persona)</td></tr>
-  <tr><td>Nivel de permisos de la lista</td><td>App activity</td><td>Controlar quién puede modificarla</td></tr>
+  <tr><th>Dato</th><th>Tipo</th><th>Para qué</th></tr>
+  <tr><td>Nombre de la lista o de la iglesia (elegido por vos)</td><td>Contenido generado por el usuario</td><td>Identificar la lista o la iglesia</td></tr>
+  <tr><td>Canciones, tonos, notas para el equipo y letras adaptadas</td><td>Contenido generado por el usuario</td><td>Que todo el equipo vea lo mismo</td></tr>
+  <tr><td>Identificador anónimo del dispositivo</td><td>Identificador del dispositivo</td><td>Saber quién es el creador y cuántos dispositivos siguen la lista (sin identificar a la persona)</td></tr>
+  <tr><td>Nivel de permisos de la lista</td><td>Actividad de la app</td><td>Controlar quién puede modificarla</td></tr>
 </table>
 
-<h3>3.3 Identificador anónimo del dispositivo</h3>
+<h3>3.3 Notificaciones (avisos y recordatorios)</h3>
+<p>La aplicación puede enviarte avisos cuando se agregan canciones nuevas o hay novedades. Para eso utiliza <strong>Firebase Cloud Messaging</strong>, un servicio de Google.</p>
+<table>
+  <tr><th>Dato</th><th>Tipo</th><th>Para qué</th></tr>
+  <tr><td>Token de notificaciones</td><td>Identificador del dispositivo</td><td>Que Google sepa a qué dispositivo entregar el aviso</td></tr>
+</table>
+<p>Ese token lo genera Google, es propio de la instalación y <strong>no contiene información personal</strong>. No lo usamos para identificarte ni lo cruzamos con ningún otro dato: los avisos se envían a todos los dispositivos por igual, sin segmentar ni personalizar. No sabemos quién recibe cada uno.</p>
+<p>Podés <strong>desactivar los avisos en cualquier momento</strong> desde la campanita del inicio de la app, o desde los ajustes de tu teléfono. Si los desactivás, la aplicación sigue funcionando igual.</p>
+<p>La aplicación también programa <strong>recordatorios locales</strong> (por ejemplo, si hace tiempo que no la abrís). Esos se generan y se guardan enteramente en tu teléfono: <strong>no se transmite ningún dato</strong> para que funcionen.</p>
+
+<h3>3.4 Encuestas dentro de la aplicación</h3>
+<p>Ocasionalmente puede aparecer una breve encuesta al abrir la aplicación (por ejemplo, para preguntarte qué funciones te gustaría que agreguemos). <strong>Responderla es completamente voluntario</strong>: podés cerrarla sin contestar y no vuelve a aparecer.</p>
+<p>Si decidís responder, se transmiten a nuestro servidor (<strong>Supabase</strong>) únicamente estos datos:</p>
+<table>
+  <tr><th>Dato</th><th>Tipo</th><th>Para qué</th></tr>
+  <tr><td>La opción que elegiste</td><td>Actividad de la app</td><td>Contar los resultados</td></tr>
+  <tr><td>El comentario que escribiste, si escribiste uno</td><td>Contenido generado por el usuario</td><td>Leer tus sugerencias</td></tr>
+  <tr><td>Identificador anónimo del dispositivo</td><td>Identificador del dispositivo</td><td>Que no aparezca dos veces la misma encuesta</td></tr>
+</table>
+<p><strong>Las encuestas son anónimas.</strong> El identificador del dispositivo no está asociado a tu nombre, correo, teléfono ni a ningún dato personal, así que no podemos saber quién respondió cada cosa. Las respuestas no se publican ni son visibles para otros usuarios: solo las ve el desarrollador, en conjunto.</p>
+<div class="highlight">
+  <p><strong>Importante:</strong> el campo de comentario es de texto libre. <strong>No escribas ahí datos personales</strong> (tu nombre, teléfono, dirección o correo). Si lo hicieras, esa información quedaría guardada junto a tu respuesta. Si querés que borremos un comentario, escribinos y lo eliminamos.</p>
+</div>
+
+<h3>3.5 Pedir una canción o avisar de un error</h3>
+<p>Si usás «Pedir canción» o nos avisás de un error en una canción, se transmiten a nuestro servidor (<strong>Supabase</strong>) únicamente estos datos:</p>
+<table>
+  <tr><th>Dato</th><th>Tipo</th><th>Para qué</th></tr>
+  <tr><td>El título, el artista, la categoría y el comentario que escribiste</td><td>Contenido generado por el usuario</td><td>Agregar la canción o corregir el error</td></tr>
+  <tr><td>Identificador anónimo del dispositivo</td><td>Identificador del dispositivo</td><td>Evitar envíos repetidos o abusivos</td></tr>
+  <tr><td>Sistema (Android o iOS) y versión de la app</td><td>Información de la app</td><td>Entender el error</td></tr>
+</table>
+<p>No pedimos tu nombre ni tu correo. Esos mensajes solo los lee el administrador de la aplicación. No escribas datos personales en el comentario.</p>
+
+<h3>3.6 Micrófono (solo para el afinador)</h3>
+<p>Cuando usás el afinador, la aplicación escucha la cuerda que tocás para decirte si está afinada. El sonido se analiza en el momento, dentro de tu teléfono: <strong>no se graba, no se guarda y no se envía a ningún lado</strong>.</p>
+
+<h3>3.7 Identificador anónimo del dispositivo</h3>
 <p>La aplicación genera un identificador único anónimo (ID local) la primera vez que la abrís. Este identificador <strong>no contiene información personal</strong> y no permite identificarte. Solo se utiliza para:</p>
 <ul>
-  <li>Reconocer al creador de una lista compartida</li>
+  <li>Reconocer al creador de una lista compartida o de una iglesia</li>
   <li>Contar cuántos dispositivos tienen acceso a una lista compartida</li>
+  <li>Evitar que la misma encuesta aparezca dos veces</li>
+  <li>Evitar envíos repetidos o abusivos al pedir canciones o avisar de errores</li>
 </ul>
 <p>El identificador se borra al desinstalar la aplicación.</p>
 
 <h2>4. ¿Compartimos datos con terceros?</h2>
 <p>Sí, parcialmente. La aplicación utiliza los siguientes servicios externos:</p>
 <ul>
-  <li><strong>GitHub</strong> (alojamiento del catálogo y de las listas compartidas). Política: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank">Privacy de GitHub</a>.</li>
+  <li><strong>GitHub</strong> (alojamiento del catálogo de canciones y de las partituras). Política: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank">Privacy de GitHub</a>.</li>
+  <li><strong>Firebase Cloud Messaging</strong> (Google): entrega los avisos al dispositivo. Solo recibe el token de notificaciones, sin datos personales. Política: <a href="https://firebase.google.com/support/privacy" target="_blank">Privacy de Firebase</a>.</li>
+  <li><strong>Supabase</strong>: aloja las listas compartidas, «Mi iglesia», los pedidos de canciones y las respuestas de las encuestas. Política: <a href="https://supabase.com/privacy" target="_blank">Privacy de Supabase</a>.</li>
   <li><strong>YouTube</strong>: al tocar el botón de video, abre la app o el sitio de YouTube. Política: <a href="https://policies.google.com/privacy" target="_blank">Privacy de Google</a>.</li>
   <li><strong>WhatsApp</strong>: al compartir una lista, abre WhatsApp con un mensaje pre-armado. Política: <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank">Privacy de WhatsApp</a>.</li>
-  <li><strong>PayPal</strong>: al donar, abre el sitio de PayPal en el navegador. Política: <a href="https://www.paypal.com/privacy" target="_blank">Privacy de PayPal</a>.</li>
 </ul>
 <p>No vendemos datos. No tenemos rastreadores publicitarios. No usamos servicios de analítica.</p>
 
-<h2>5. Listas compartidas son públicas</h2>
-<p>Es importante saber que las listas compartidas se almacenan en un repositorio <strong>público</strong> de GitHub. Esto significa que cualquier persona con el código de 5 caracteres (o que conozca el nombre del archivo) puede acceder a su contenido. <strong>No incluyas información confidencial o personal en los nombres o contenidos de tus listas.</strong></p>
+<h2>5. Las listas compartidas y las iglesias se abren con un código</h2>
+<p>Cualquier persona que tenga el código de 5 letras de una lista compartida o de una iglesia puede ver su contenido y, según el permiso, también cambiarlo. <strong>No incluyas información confidencial o personal en los nombres, las notas o los contenidos.</strong></p>
 
 <h2>6. Seguridad de los datos</h2>
 <ul>
-  <li>Toda comunicación con GitHub se realiza mediante <strong>HTTPS / TLS</strong> (cifrado en tránsito).</li>
-  <li>Los datos guardados localmente quedan dentro del almacenamiento privado de la app, protegido por el sistema operativo.</li>
-  <li>No tenemos servidores propios donde se acumulen datos.</li>
+  <li>Toda comunicación con los servicios que usa la app se realiza mediante <strong>HTTPS / TLS</strong> (cifrado en tránsito).</li>
+  <li>Los datos guardados localmente quedan dentro del almacenamiento privado de la app, protegido por el sistema operativo (sandbox de Android e iOS).</li>
+  <li>Los datos que se transmiten se guardan en Supabase, no en servidores propios.</li>
 </ul>
 
 <h2>7. Tus derechos sobre los datos</h2>
@@ -152,7 +194,8 @@
   <li><strong>Eliminarlos</strong>:
     <ul>
       <li>Para borrar datos locales: desinstalá la app o usá las opciones de borrado dentro de cada sección.</li>
-      <li>Para borrar una lista compartida creada por vos: desde la app, tocá el botón de eliminar — se borra de tu dispositivo y del servidor de GitHub.</li>
+      <li>Para borrar una lista compartida creada por vos: desde la app, tocá el botón de eliminar — se borra de tu dispositivo y del servidor.</li>
+      <li>Para borrar una iglesia, un pedido de canción o un comentario de una encuesta: escribinos y lo borramos.</li>
       <li>Si querés solicitar el borrado completo de cualquier dato relacionado con tu identificador anónimo, escribinos a <a href="mailto:tomicorvetto@gmail.com">tomicorvetto@gmail.com</a> y lo procesamos en un plazo máximo de 30 días.</li>
     </ul>
   </li>
@@ -162,15 +205,21 @@
 <h2>8. Conservación de datos</h2>
 <ul>
   <li><strong>Datos locales</strong>: se conservan mientras la aplicación esté instalada.</li>
-  <li><strong>Listas compartidas</strong>: se conservan en GitHub mientras el creador no las elimine. Si se elimina la lista, también se borra del servidor.</li>
+  <li><strong>Listas compartidas</strong>: se conservan en el servidor mientras el creador no las elimine. Si se elimina la lista, también se borra del servidor.</li>
+  <li><strong>Iglesias, pedidos de canciones y respuestas de encuestas</strong>: se conservan mientras sirvan para el funcionamiento de la app, o hasta que pidas que los borremos.</li>
 </ul>
 
 <h2>9. Permisos del sistema</h2>
-<p>La aplicación solicita los siguientes permisos de Android:</p>
+<p>La aplicación solicita los siguientes permisos del sistema operativo:</p>
 <ul>
-  <li><strong>Acceso a Internet</strong>: necesario para descargar el catálogo de canciones, sincronizar listas compartidas y abrir enlaces externos (YouTube, PayPal, WhatsApp).</li>
+  <li><strong>Acceso a Internet</strong>: necesario para descargar el catálogo de canciones, sincronizar listas compartidas y abrir enlaces externos (YouTube, WhatsApp).</li>
+  <li><strong>Red local (Wi-Fi)</strong>: usado únicamente por la función de "Proyectar en TV" (Chromecast) para encontrar televisores o dispositivos Chromecast conectados a la misma red Wi-Fi que tu teléfono. No se envía información personal por esta vía; solo se transmite el contenido de la canción que elegís proyectar. Podés usar la app sin conceder este permiso; simplemente no vas a poder proyectar a un TV.</li>
+  <li><strong>Micrófono</strong>: usado únicamente por el afinador. No se graba, no se guarda ni se envía nada. Podés negarlo: el resto de la aplicación funciona igual.</li>
+  <li><strong>Mantener la pantalla encendida</strong>: mientras estás viendo una canción, para que no se apague mientras tocás. No implica recolección de datos.</li>
+  <li><strong>Notificaciones</strong>: para avisarte cuando hay canciones nuevas o novedades, y para los recordatorios. Se te pide al abrir la app por primera vez y podés negarlo: la aplicación funciona igual sin este permiso. También podés desactivarlo después desde la campanita del inicio.</li>
+  <li><strong>Iniciar al encender el teléfono</strong> (Android): únicamente para volver a programar los recordatorios locales después de reiniciar. La aplicación no se abre ni funciona en segundo plano por esto.</li>
 </ul>
-<p>La aplicación <strong>no solicita</strong> acceso a ubicación, cámara, micrófono, contactos, fotos, almacenamiento externo, calendario ni a ningún otro dato sensible.</p>
+<p>La aplicación <strong>no solicita</strong> acceso a ubicación, cámara, contactos, fotos, almacenamiento externo, calendario, Bluetooth, salud, identificadores publicitarios (IDFA) ni a ningún otro dato sensible.</p>
 
 <h2>10. Niños y menores</h2>
 <p>La aplicación es apta para todos los públicos. No recolectamos información personal de ningún usuario, sin importar su edad. La aplicación no está dirigida principalmente a menores de 13 años, pero su uso por parte de menores no implica recolección de datos personales adicionales.</p>
